@@ -2,8 +2,6 @@
 # test easily this image or to give some
 # config to copy/paste for an easier 
 # integration in an application
-version: "3.5"
-
 services:
   shibboleth-sp:
     container_name: shibboleth-sp

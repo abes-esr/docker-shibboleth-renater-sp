@@ -1,4 +1,4 @@
-FROM httpd:2.4.58
+FROM httpd:2.4.71-trixie
 
 # apache2: to have the apache web server able to authenticate and to reverse proxy the real application
 # libapache2-mod-shib: to have mod_shib for apache and the shibd daemon
